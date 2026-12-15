@@ -8,7 +8,7 @@
 - ___
 [Physical Examination]
 - Vital signs: {normotensive, hypertensive, hypotensive} {and bradycardia, and normal heart beat, and tachycardia}
-- O2 demand: SPO2: >92% with {RA,NC,Mask,NRM,BiPAP,ETT,HFNC,Tracheostomy}
+- O2 demand: ___ with {RA,NC,Mask,NRM,BiPAP,ETT,HFNC,Tracheostomy}
 - Consciousness: E{1,2,3,4}V{1,2,3,4,5,T,A}M{1,2,3,4,5,6}
 - Cognition: {intact, disoriented, apathy, akinetic mutism, not assessable due to} {drowsy state, medication effect} ___
 - Tubes: {none, Foley catheter+, nasogastric tube+, central line+, endotracheal tube+, tracheostomy+} ___
